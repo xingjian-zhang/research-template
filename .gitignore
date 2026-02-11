@@ -1,0 +1,42 @@
+# Data
+data/
+
+# Model artifacts
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+*.egg
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# LaTeX build artifacts
+writing/*.aux
+writing/*.log
+writing/*.out
+writing/*.bbl
+writing/*.blg
+writing/*.fdb_latexmk
+writing/*.fls
+writing/*.synctex.gz
+writing/*.toc
